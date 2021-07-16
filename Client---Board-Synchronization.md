@@ -1,5 +1,3 @@
-# Client - Board Synchronization 
-
 Currently, only the MINDROVE_WIFI_BOARD supports this feature!
 #### Two types of *sync* signals can be sent: **1** and **2**. 
 
