@@ -1,4 +1,4 @@
-On Python and C# you can access the following instructions through **MindroveConfigMode** class.
+In Python and C# you can access the following instructions through **MindroveConfigMode** class.
 
 | Instruction 	| Meaning                                   	|
 |-------------	|-------------------------------------------	|
