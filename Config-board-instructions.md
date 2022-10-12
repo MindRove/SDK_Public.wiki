@@ -1,5 +1,6 @@
 In Python and C# you can access the following instructions through **MindroveConfigMode** class.
-Switching between modes comes to effect a couple hundred milliseconds after the command is given.
+
+Switching between IMP_MODE and EEG_MODE comes to effect a couple hundred milliseconds after the command is given.
 
 | Instruction 	| Meaning                                   	|
 |-------------	|-------------------------------------------	|
